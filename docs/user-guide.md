@@ -291,11 +291,11 @@ neuDiff currently supports these datasets:
 
 1. **Male CNS**
    - Comprehensive cell type catalogue for male Drosophila CNS
-   - URL: https://reiserlab.github.io/celltype-explorer-drosophila-male-cns
+   - URL: https://reiserlab.org/celltype-explorer-drosophila-male-cns
 
 2. **Female Adult Fly Brain**
    - Cell type catalogue for female Drosophila adult fly brain
-   - URL: https://reiserlab.github.io/celltype-explorer-drosophila-female-adult-fly-brain/
+   - URL: https://reiserlab.org/celltype-explorer-drosophila-female-adult-fly-brain/
 
 More datasets can be added by the development team.
 
