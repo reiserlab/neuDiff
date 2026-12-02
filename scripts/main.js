@@ -34,11 +34,11 @@ window.opticDatasetRegistry = datasetRegistry;
 // Seed with a default dataset entry; feel free to replace or add more elsewhere.
 datasetRegistry.add(
   "Male CNS",
-  "https://reiserlab.github.io/celltype-explorer-drosophila-male-cns/",
+  "https://reiserlab.org/celltype-explorer-drosophila-male-cns/",
 );
 datasetRegistry.add(
   "Female Adult Fly Brain",
-  "https://reiserlab.github.io/celltype-explorer-drosophila-female-adult-fly-brain/",
+  "https://reiserlab.org/celltype-explorer-drosophila-female-adult-fly-brain/",
 );
 
 document.addEventListener("DOMContentLoaded", () => {
